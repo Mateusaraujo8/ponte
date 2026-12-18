@@ -1,0 +1,775 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T15:59:15.359Z",
+  "title": "Design System: Ponte",
+  "extensions": {
+    "colorMeta": {
+      "petrol": {
+        "role": "primary",
+        "displayName": "Petróleo do Saguão",
+        "canonical": "#0e3b43",
+        "tonalRamp": [
+          "#0e3b43",
+          "#0b2c32",
+          "#071e22",
+          "#041113",
+          "#4a6c72",
+          "#879da1",
+          "#c3ced0",
+          "#e7ebec"
+        ]
+      },
+      "petrol-deep": {
+        "role": "primary",
+        "displayName": "Petróleo Fundo",
+        "canonical": "#0a2d33",
+        "tonalRamp": [
+          "#0a2d33",
+          "#082226",
+          "#05171a",
+          "#030d0e",
+          "#476266",
+          "#859699",
+          "#c2cbcc",
+          "#e7eaeb"
+        ]
+      },
+      "petrol-ink": {
+        "role": "primary",
+        "displayName": "Tinta sobre Petróleo",
+        "canonical": "#9fc4c4",
+        "tonalRamp": [
+          "#9fc4c4",
+          "#779393",
+          "#506262",
+          "#2d3737",
+          "#b7d3d3",
+          "#cfe2e2",
+          "#e7f0f0",
+          "#f5f9f9"
+        ]
+      },
+      "petrol-soft": {
+        "role": "primary",
+        "displayName": "Petróleo Lavado",
+        "canonical": "#e3eeee",
+        "tonalRamp": [
+          "#e3eeee",
+          "#aab3b3",
+          "#727777",
+          "#404343",
+          "#eaf2f2",
+          "#f1f7f7",
+          "#f8fbfb",
+          "#fcfdfd"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Chão do Saguão",
+        "canonical": "#eef0ee",
+        "tonalRamp": [
+          "#eef0ee",
+          "#b3b4b3",
+          "#777877",
+          "#434343",
+          "#f2f4f2",
+          "#f7f8f7",
+          "#fbfbfb",
+          "#fdfefd"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Papel",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#ffffff",
+          "#bfbfbf",
+          "#808080",
+          "#474747",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#15191c",
+        "tonalRamp": [
+          "#15191c",
+          "#101315",
+          "#0b0d0e",
+          "#060708",
+          "#505355",
+          "#8a8c8e",
+          "#c5c6c6",
+          "#e8e8e8"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Tinta Secundária",
+        "canonical": "#3d4645",
+        "tonalRamp": [
+          "#3d4645",
+          "#2e3534",
+          "#1f2323",
+          "#111413",
+          "#6e7474",
+          "#9ea3a2",
+          "#cfd1d1",
+          "#ecedec"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Tinta de Apoio",
+        "canonical": "#56605f",
+        "tonalRamp": [
+          "#56605f",
+          "#414847",
+          "#2b3030",
+          "#181b1b",
+          "#808887",
+          "#abb0af",
+          "#d5d7d7",
+          "#eeefef"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Linha Fina",
+        "canonical": "#dde2df",
+        "tonalRamp": [
+          "#dde2df",
+          "#a6aaa7",
+          "#6f7170",
+          "#3e3f3e",
+          "#e6e9e7",
+          "#eef1ef",
+          "#f7f8f7",
+          "#fcfcfc"
+        ]
+      },
+      "line-2": {
+        "role": "neutral",
+        "displayName": "Borda de Painel",
+        "canonical": "#c9cfcc",
+        "tonalRamp": [
+          "#c9cfcc",
+          "#979b99",
+          "#656866",
+          "#383a39",
+          "#d7dbd9",
+          "#e4e7e6",
+          "#f2f3f2",
+          "#fafafa"
+        ]
+      },
+      "perf": {
+        "role": "neutral",
+        "displayName": "Picote",
+        "canonical": "#b3bbb8",
+        "tonalRamp": [
+          "#b3bbb8",
+          "#868c8a",
+          "#5a5e5c",
+          "#323434",
+          "#c6ccca",
+          "#d9dddc",
+          "#eceeed",
+          "#f7f8f8"
+        ]
+      },
+      "signal": {
+        "role": "secondary",
+        "displayName": "Laranja de Chamada",
+        "canonical": "#ff6b1a",
+        "tonalRamp": [
+          "#ff6b1a",
+          "#bf5014",
+          "#80360d",
+          "#471e07",
+          "#ff9053",
+          "#ffb58d",
+          "#ffdac6",
+          "#fff0e8"
+        ]
+      },
+      "signal-soft": {
+        "role": "secondary",
+        "displayName": "Linha Acesa",
+        "canonical": "#fff1e8",
+        "tonalRamp": [
+          "#fff1e8",
+          "#bfb5ae",
+          "#807974",
+          "#474341",
+          "#fff5ee",
+          "#fff8f4",
+          "#fffcf9",
+          "#fffefd"
+        ]
+      },
+      "signal-hover": {
+        "role": "secondary",
+        "displayName": "Linha Acesa (hover)",
+        "canonical": "#ffe9db",
+        "tonalRamp": [
+          "#ffe9db",
+          "#bfafa4",
+          "#80756e",
+          "#47413d",
+          "#ffefe4",
+          "#fff4ed",
+          "#fffaf6",
+          "#fffdfb"
+        ]
+      },
+      "hover": {
+        "role": "neutral",
+        "displayName": "Hover de Linha",
+        "canonical": "#f6f8f7",
+        "tonalRamp": [
+          "#f6f8f7",
+          "#b9bab9",
+          "#7b7c7c",
+          "#454545",
+          "#f8faf9",
+          "#fbfcfb",
+          "#fdfdfd",
+          "#fefefe"
+        ]
+      },
+      "status-aguardando": {
+        "role": "tertiary",
+        "displayName": "Aguardando",
+        "canonical": "#755700",
+        "tonalRamp": [
+          "#755700",
+          "#584100",
+          "#3b2c00",
+          "#211800",
+          "#988140",
+          "#baab80",
+          "#ddd5bf",
+          "#f1eee6"
+        ]
+      },
+      "status-em-analise": {
+        "role": "tertiary",
+        "displayName": "Em análise",
+        "canonical": "#196a61",
+        "tonalRamp": [
+          "#196a61",
+          "#135049",
+          "#0d3531",
+          "#071e1b",
+          "#538f89",
+          "#8cb5b0",
+          "#c6dad8",
+          "#e8f0ef"
+        ]
+      },
+      "status-pendente": {
+        "role": "tertiary",
+        "displayName": "Pendente",
+        "canonical": "#9a3f08",
+        "tonalRamp": [
+          "#9a3f08",
+          "#742f06",
+          "#4d2004",
+          "#2b1202",
+          "#b36f46",
+          "#cd9f84",
+          "#e6cfc1",
+          "#f5ece6"
+        ]
+      },
+      "status-aprovado": {
+        "role": "tertiary",
+        "displayName": "Aprovado",
+        "canonical": "#286b35",
+        "tonalRamp": [
+          "#286b35",
+          "#1e5028",
+          "#14361b",
+          "#0b1e0f",
+          "#5e9068",
+          "#94b59a",
+          "#c9dacd",
+          "#eaf0eb"
+        ]
+      },
+      "status-recusado": {
+        "role": "tertiary",
+        "displayName": "Recusado",
+        "canonical": "#a53124",
+        "tonalRamp": [
+          "#a53124",
+          "#7c251b",
+          "#531912",
+          "#2e0e0a",
+          "#bc655b",
+          "#d29892",
+          "#e9ccc8",
+          "#f6eae9"
+        ]
+      },
+      "status-aguardando-lit": {
+        "role": "tertiary",
+        "displayName": "Aguardando sobre petróleo",
+        "canonical": "#f2cf5b",
+        "tonalRamp": [
+          "#f2cf5b",
+          "#b69b44",
+          "#79682e",
+          "#443a19",
+          "#f5db84",
+          "#f9e7ad",
+          "#fcf3d6",
+          "#fefaef"
+        ]
+      },
+      "status-em-analise-lit": {
+        "role": "tertiary",
+        "displayName": "Em análise sobre petróleo",
+        "canonical": "#7fd1c6",
+        "tonalRamp": [
+          "#7fd1c6",
+          "#5f9d95",
+          "#406963",
+          "#243b37",
+          "#9fddd4",
+          "#bfe8e3",
+          "#dff4f1",
+          "#f2faf9"
+        ]
+      },
+      "status-pendente-lit": {
+        "role": "tertiary",
+        "displayName": "Pendente sobre petróleo",
+        "canonical": "#f4a66c",
+        "tonalRamp": [
+          "#f4a66c",
+          "#b77d51",
+          "#7a5336",
+          "#442e1e",
+          "#f7bc91",
+          "#fad3b6",
+          "#fce9da",
+          "#fef6f0"
+        ]
+      },
+      "status-aprovado-lit": {
+        "role": "tertiary",
+        "displayName": "Aprovado sobre petróleo",
+        "canonical": "#93d6a0",
+        "tonalRamp": [
+          "#93d6a0",
+          "#6ea178",
+          "#4a6b50",
+          "#293c2d",
+          "#aee0b8",
+          "#c9ebd0",
+          "#e4f5e7",
+          "#f4fbf6"
+        ]
+      },
+      "status-recusado-lit": {
+        "role": "tertiary",
+        "displayName": "Recusado sobre petróleo",
+        "canonical": "#ff9c8f",
+        "tonalRamp": [
+          "#ff9c8f",
+          "#bf756b",
+          "#804e48",
+          "#472c28",
+          "#ffb5ab",
+          "#ffcec7",
+          "#ffe6e3",
+          "#fff5f4"
+        ]
+      },
+      "dark-bar": {
+        "role": "neutral",
+        "displayName": "Barra Escura",
+        "canonical": "#082227",
+        "tonalRamp": [
+          "#082227",
+          "#061a1d",
+          "#041114",
+          "#020a0b",
+          "#46595d",
+          "#849193",
+          "#c1c8c9",
+          "#e6e9e9"
+        ]
+      },
+      "dark-ground": {
+        "role": "neutral",
+        "displayName": "Chão Escuro",
+        "canonical": "#0b1b1f",
+        "tonalRamp": [
+          "#0b1b1f",
+          "#081417",
+          "#060e10",
+          "#030809",
+          "#485457",
+          "#858d8f",
+          "#c2c6c7",
+          "#e7e8e9"
+        ]
+      },
+      "dark-panel": {
+        "role": "neutral",
+        "displayName": "Papel Escuro",
+        "canonical": "#10262b",
+        "tonalRamp": [
+          "#10262b",
+          "#0c1d20",
+          "#081316",
+          "#040b0c",
+          "#4c5c60",
+          "#889395",
+          "#c3c9ca",
+          "#e7e9ea"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Tinta Clara",
+        "canonical": "#e3ecea",
+        "tonalRamp": [
+          "#e3ecea",
+          "#aab1b0",
+          "#727675",
+          "#404242",
+          "#eaf1ef",
+          "#f1f6f5",
+          "#f8fafa",
+          "#fcfdfd"
+        ]
+      },
+      "dark-accent": {
+        "role": "primary",
+        "displayName": "Petróleo Aceso",
+        "canonical": "#1d6b72",
+        "tonalRamp": [
+          "#1d6b72",
+          "#165056",
+          "#0f3639",
+          "#081e20",
+          "#569095",
+          "#8eb5b9",
+          "#c7dadc",
+          "#e8f0f1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Títulos de painel e nome do cliente no cartão."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nome da conversa no cabeçalho do chat."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "PONTE na barra e no canhoto do login."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido, mensagens (1.45) e campos."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Rótulos de campo, chaves dos segmentos e cabeçalhos de coluna, em caixa alta."
+      },
+      "status": {
+        "displayName": "Status",
+        "purpose": "Rótulo de status em caixa alta ao lado do quadradinho de cor."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Hora, CPF, telefone, contadores e metadados, sempre tabular."
+      }
+    },
+    "shadows": [
+      {
+        "name": "focus-inset",
+        "value": "inset 0 0 0 1px var(--petrol)",
+        "purpose": "Reforço de foco em campos; único box-shadow do sistema."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Curva de todos os deslocamentos."
+      },
+      {
+        "name": "msg-rise",
+        "value": "340ms, translateY(8px) + fade",
+        "purpose": "Mensagem nova entrando."
+      },
+      {
+        "name": "row-flip",
+        "value": "480ms, FLIP translateY",
+        "purpose": "Linha da fila desliza para a nova posição."
+      },
+      {
+        "name": "row-enter",
+        "value": "360ms, translateY(-6px) + fade",
+        "purpose": "Linha nova na fila."
+      },
+      {
+        "name": "status-color",
+        "value": "900ms ease-out",
+        "purpose": "Rótulo de status passa da cor antiga para a nova; portão clareia e volta."
+      },
+      {
+        "name": "status-stamp",
+        "value": "420ms, scale(1.12) + fade",
+        "purpose": "Carimbo do status no portão do cartão."
+      },
+      {
+        "name": "dialog-in",
+        "value": "260ms, translateY(6px) + fade",
+        "purpose": "Diálogos e avisos."
+      },
+      {
+        "name": "mobile-slide",
+        "value": "320ms translateX(100%)",
+        "purpose": "Conversa desliza sobre a lista no celular."
+      },
+      {
+        "name": "theme-swap",
+        "value": "350ms cor/borda/fundo",
+        "purpose": "Troca de tema sem piscar."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Todas as animações e transições caem para 0,01ms; animações JS não rodam."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "760px"
+      },
+      {
+        "name": "phone-narrow",
+        "value": "420px"
+      },
+      {
+        "name": "board-container",
+        "value": "520px"
+      },
+      {
+        "name": "main-container",
+        "value": "820px"
+      }
+    ],
+    "themes": {
+      "storageKey": "ponte.theme",
+      "default": "claro",
+      "dark": {
+        "attribute": "data-theme=dark",
+        "name": "Cartão de embarque (escuro)"
+      },
+      "optional": {
+        "pastas": {
+          "name": "Pastas suspensas",
+          "sans": "Archivo",
+          "bar": "#2d4a40",
+          "ground": "#e4e8e3",
+          "panel": "#fbfaf6",
+          "ink": "#1d2421",
+          "signal": "#e8913a",
+          "accent": "#2d4a40",
+          "extra": "wordmark expandido (font-stretch 125%)"
+        },
+        "carimbo": {
+          "name": "Carimbo de balcão",
+          "sans": "Public Sans",
+          "display": "Big Shoulders Stencil Text",
+          "bar": "#2a4fa0",
+          "ground": "#f3f4f1",
+          "panel": "#fff",
+          "ink": "#1b2030",
+          "signal": "#ff7a45",
+          "accent": "#2a4fa0",
+          "extra": "títulos em estêncil 26px"
+        },
+        "linha": {
+          "name": "Linha do pedido",
+          "sans": "Hanken Grotesk",
+          "bar": "#14213d",
+          "ground": "#f4f1ea",
+          "panel": "#fffdf8",
+          "ink": "#14213d",
+          "signal": "#e7a92b",
+          "accent": "#14213d"
+        },
+        "mapa": {
+          "name": "Mapa do passeio",
+          "sans": "Bricolage Grotesque",
+          "bar": "#1d3a28",
+          "ground": "#eef3e6",
+          "panel": "#fffef8",
+          "ink": "#1d3a28",
+          "signal": "#ffd23f",
+          "accent": "#2f7a3d",
+          "extra": "balões 12px"
+        },
+        "painel": {
+          "name": "Painel da rodoviária",
+          "sans": "Barlow",
+          "display": "Barlow Condensed",
+          "bar": "#1b1d21",
+          "ground": "#f1efe9",
+          "panel": "#fffdf9",
+          "ink": "#1b1d21",
+          "signal": "#f5b82e",
+          "accent": "#1b1d21",
+          "extra": "títulos em caixa alta; aba ativa e wordmark em âmbar"
+        },
+        "elenco": {
+          "name": "Elenco da equipe",
+          "sans": "Nunito",
+          "bar": "#3a2e4f",
+          "ground": "#fff8f1",
+          "panel": "#fff",
+          "ink": "#3a2e4f",
+          "signal": "#ff9e7a",
+          "accent": "#3a2e4f",
+          "extra": "cantos macios: botões e campos 8px, balões e cartão 14px, avatar redondo"
+        }
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Botão padrão",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Ação comum: papel com borda fina.",
+      "html": "<button class=\"ds-btn\">Filtrar</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid #c9cfcc;border-radius:4px;background:#fff;color:#15191c;font:700 14px \"Schibsted Grotesk\",\"Segoe UI\",sans-serif;cursor:pointer;transition:background-color .15s,border-color .15s}.ds-btn:hover{background:#eef0ee;border-color:#b3bbb8}.ds-btn:focus-visible{outline:2px solid #0e3b43;outline-offset:2px}"
+    },
+    {
+      "name": "Botão principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ação principal: petróleo cheio.",
+      "html": "<button class=\"ds-btn-primary\">Enviar</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid #0e3b43;border-radius:4px;background:#0e3b43;color:#fff;font:700 14px \"Schibsted Grotesk\",\"Segoe UI\",sans-serif;cursor:pointer;transition:background-color .15s}.ds-btn-primary:hover{background:#0a2d33;border-color:#0a2d33}.ds-btn-primary:focus-visible{outline:2px solid #0e3b43;outline-offset:2px}"
+    },
+    {
+      "name": "Campo",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo com rótulo em caixa alta.",
+      "html": "<label class=\"ds-label\">CPF<input class=\"ds-input\" placeholder=\"000.000.000-00\"></label>",
+      "css": ".ds-label{display:grid;gap:5px;font:700 11px \"Schibsted Grotesk\",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#56605f}.ds-input{padding:9px 12px;border:1px solid #b3bbb8;border-radius:4px;background:#fff;font:400 15px \"Schibsted Grotesk\",sans-serif;letter-spacing:normal;color:#15191c}.ds-input:focus{outline:none;border-color:#0e3b43;box-shadow:inset 0 0 0 1px #0e3b43}"
+    },
+    {
+      "name": "Abas da barra",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Abas na barra petróleo com contador de novidade.",
+      "html": "<nav class=\"ds-bar\"><b class=\"ds-wm\">PONTE</b><button class=\"ds-tab\" aria-selected=\"true\">Pedidos <span class=\"ds-badge\">3</span></button><button class=\"ds-tab\">Conversas</button></nav>",
+      "css": ".ds-bar{display:flex;align-items:center;gap:4px;height:56px;padding:0 20px;background:#0e3b43;color:#d7e6e6}.ds-wm{font:800 18px \"Schibsted Grotesk\",sans-serif;letter-spacing:.16em;color:#fff;margin-right:24px}.ds-tab{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border:0;border-radius:4px;background:none;color:inherit;font:500 14px \"Schibsted Grotesk\",sans-serif;cursor:pointer}.ds-tab:hover{background:rgba(255,255,255,.08)}.ds-tab[aria-selected=true]{background:#fff;color:#0e3b43;font-weight:700}.ds-tab:focus-visible{outline:2px solid #fff;outline-offset:2px}.ds-badge{display:inline-grid;place-items:center;min-width:20px;height:18px;padding:0 5px;border-radius:3px;background:#ff6b1a;color:#15191c;font:600 11px \"Martian Mono\",monospace}"
+    },
+    {
+      "name": "Filtro segmentado",
+      "kind": "chip",
+      "refersTo": "segmented",
+      "description": "Filtros da fila; o ativo inverte para tinta.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Abertos <span>12</span></button><button aria-pressed=\"false\">Meus <span>4</span></button><button aria-pressed=\"false\">Todos <span>40</span></button></div>",
+      "css": ".ds-seg{display:inline-flex;border:1px solid #c9cfcc;border-radius:4px;overflow:hidden}.ds-seg button{display:inline-flex;gap:5px;padding:6px 10px;border:0;border-right:1px solid #c9cfcc;background:#fff;color:#15191c;font:500 13px \"Schibsted Grotesk\",sans-serif;cursor:pointer}.ds-seg button:last-child{border-right:0}.ds-seg button:hover{background:#eef0ee}.ds-seg button span{font:11px \"Martian Mono\",monospace;color:#56605f}.ds-seg button[aria-pressed=true]{background:#15191c;color:#fff}.ds-seg button[aria-pressed=true] span{color:#c9d2d0}"
+    },
+    {
+      "name": "Linha da fila",
+      "kind": "custom",
+      "refersTo": "queue-row",
+      "description": "Linha do painel do portão, acesa em laranja até ser aberta.",
+      "html": "<button class=\"ds-row ds-lit\"><span class=\"ds-when\">09:42</span><span class=\"ds-who\"><b>Maria Souza</b><small>Ana · balcão</small></span><span class=\"ds-tipo\">Novo cartão</span><span class=\"ds-status ds-pe\">Pendente</span></button>",
+      "css": ".ds-row{display:grid;grid-template-columns:60px minmax(0,1fr) 8.5rem 10.5rem;column-gap:14px;align-items:center;width:100%;padding:11px 20px;border:0;border-bottom:1px solid #dde2df;background:#fff;text-align:left;font:15px \"Schibsted Grotesk\",sans-serif;color:#15191c;cursor:pointer;transition:background-color .5s cubic-bezier(.16,1,.3,1)}.ds-row:hover{background:#f6f8f7}.ds-row.ds-lit{background:#fff1e8}.ds-row.ds-lit:hover{background:#ffe9db}.ds-row:focus-visible{outline:2px solid #0e3b43;outline-offset:2px}.ds-when{font:13px \"Martian Mono\",monospace;color:#3d4645}.ds-who b{display:block;font-weight:700}.ds-who small{display:block;font-size:13px;color:#56605f}.ds-tipo{font-size:14px;color:#3d4645}.ds-status{display:inline-flex;align-items:center;gap:7px;font:700 12px \"Schibsted Grotesk\",sans-serif;letter-spacing:.08em;text-transform:uppercase}.ds-status::before{content:\"\";width:10px;height:10px;border-radius:2px;background:currentColor}.ds-pe{color:#9a3f08}"
+    },
+    {
+      "name": "Cartão de embarque",
+      "kind": "card",
+      "refersTo": "pass-card",
+      "description": "Pedido em segmentos picotados; o último é o portão petróleo com o status.",
+      "html": "<div class=\"ds-pass\"><div class=\"ds-s\"><div class=\"ds-k\">Cliente</div><div class=\"ds-v ds-big\">Maria Souza</div></div><div class=\"ds-s\"><div class=\"ds-k\">Tipo</div><div class=\"ds-v\">Novo cartão</div></div><div class=\"ds-s\"><div class=\"ds-k\">CPF</div><div class=\"ds-v ds-num\">123.456.789-00</div></div><div class=\"ds-s ds-gate\"><div class=\"ds-k\">Status</div><div class=\"ds-st\">Em análise</div></div></div>",
+      "css": ".ds-pass{display:grid;grid-template-columns:1.5fr 1fr auto 172px;background:#fff;border:1px solid #c9cfcc;border-radius:8px;overflow:hidden;font-family:\"Schibsted Grotesk\",sans-serif;color:#15191c}.ds-s{padding:14px 18px;border-right:1px dashed #b3bbb8}.ds-k{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#56605f}.ds-v{margin-top:3px;font-size:16px;font-weight:700}.ds-big{font-size:22px;font-weight:800;line-height:1.15}.ds-num{font:600 13px \"Martian Mono\",monospace;white-space:nowrap}.ds-gate{border-right:0;background:#0e3b43;color:#fff;display:flex;flex-direction:column;justify-content:center}.ds-gate .ds-k{color:#9fc4c4}.ds-st{display:inline-flex;align-items:center;gap:7px;margin-top:6px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.ds-st::before{content:\"\";width:12px;height:12px;border-radius:2px;background:#7fd1c6}"
+    },
+    {
+      "name": "Balões de mensagem",
+      "kind": "custom",
+      "refersTo": "bubble",
+      "description": "Balão alheio em papel; o próprio em petróleo.",
+      "html": "<div class=\"ds-msgs\"><div class=\"ds-b\">Pode mandar o comprovante?<small>09:41</small></div><div class=\"ds-b ds-mine\">Enviando agora.<small>09:42 ✓✓</small></div></div>",
+      "css": ".ds-msgs{display:flex;flex-direction:column;gap:6px;padding:12px;background:#eef0ee;font:15px/1.45 \"Schibsted Grotesk\",sans-serif}.ds-b{align-self:flex-start;max-width:70%;padding:9px 13px 6px;background:#fff;border:1px solid #d3d9d6;border-radius:6px;color:#15191c}.ds-b small{display:block;text-align:right;font:10px \"Martian Mono\",monospace;color:#56605f}.ds-mine{align-self:flex-end;background:#0e3b43;border-color:#0e3b43;color:#fff}.ds-mine small{color:#9fc4c4}"
+    }
+  ],
+  "narrative": {
+    "northStar": "O Portão de Embarque",
+    "overview": "Cada pedido de análise é um cartão de embarque dividido em segmentos picotados (cliente, tipo, CPF, telefone, status), e a fila de pedidos é o painel do portão: uma tabela de colunas fixas lida de relance o dia todo. A barra superior petróleo é o teto do saguão; o chão é um cinza-esverdeado claro; os painéis são brancos, separados por linhas finas, nunca por sombras.\n\nA densidade é de ferramenta de expediente: texto de 15px, linhas de 11px de respiro, números em mono tabular. O laranja é a única cor que grita, e só grita para dizer \"isto mudou\" ou \"isto chegou\". O status fala por um quadradinho de cor com rótulo em caixa alta, como o letreiro de um voo.\n\nO sistema rejeita o chat genérico: lista com avatares redondos, balões azuis, cartões todos iguais, ícone de balão.",
+    "keyCharacteristics": [
+      "Barra petróleo, chão `ground`, painéis brancos com linhas de 1px.",
+      "Picote tracejado (1px dashed `perf`) entre segmentos e em divisórias de cartão, menu e diálogo.",
+      "Números, horas, CPF e contadores em Martian Mono tabular.",
+      "Status = quadrado de 10px + rótulo em caixa alta.",
+      "Laranja reservado ao sinal de novidade.",
+      "Sem sombras; profundidade por cor de superfície.",
+      "Movimento curto e com significado, desligado em \"reduzir movimento\"."
+    ],
+    "rules": [
+      {
+        "name": "The One Signal Rule",
+        "body": "O laranja (`signal`) só aparece onde algo mudou ou chegou e ainda não foi visto: contador, etiqueta e linha acesa. Nunca em botão, título, ícone ou decoração. Se nada mudou, a tela não tem laranja.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Part Status Rule",
+        "body": "Status nunca é só cor: sempre quadrado + palavra em caixa alta.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Todo número que se compara ou confere usa Martian Mono com `tabular-nums`. Texto em prosa nunca usa mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Shadow Rule",
+        "body": "Separação é linha, tracejado ou troca de superfície. Sombra projetada não entra.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do reservar o laranja para \"mudou / chegou\" (The One Signal Rule).",
+      "Do mostrar status como quadrado + palavra em caixa alta, nas cores `status-*` (claras sobre petróleo).",
+      "Do usar Martian Mono tabular para hora, CPF, telefone e contadores.",
+      "Do separar segmentos com picote tracejado de 1px `perf`.",
+      "Do usar a curva `cubic-bezier(.16, 1, .3, 1)` e durações de 260 a 480ms para deslocamentos; 900ms só para transição de cor.",
+      "Do desligar todo deslocamento em `prefers-reduced-motion: reduce`.",
+      "Do mudar temas apenas por variáveis de cor e fonte, mantendo o mesmo layout."
+    ],
+    "donts": [
+      "Don't usar sombra projetada em cartão, menu ou diálogo (The No-Shadow Rule).",
+      "Don't usar laranja em botão, título ou decoração.",
+      "Don't usar balões azuis genéricos, ícone de balão de conversa ou avatares redondos no tema padrão.",
+      "Don't carregar fontes ou recursos externos; tudo é servido pelo próprio servidor.",
+      "Don't imitar a marca da loja."
+    ]
+  }
+}

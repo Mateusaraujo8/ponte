@@ -1,0 +1,113 @@
+/* Ponte - temas extras. Cada um veio de um esboco da rodada de proposta;
+   todos usam o mesmo layout do "Cartao de embarque", so mudam cores e fontes.
+   As fontes so sao baixadas quando o tema esta em uso. */
+
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/archivo-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/archivo-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/public-sans-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/public-sans-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Big Shoulders Stencil Text"; font-style: normal; font-weight: 800; font-display: swap; src: url("../fonts/big-shoulders-stencil-text-800-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Big Shoulders Stencil Text"; font-style: normal; font-weight: 800; font-display: swap; src: url("../fonts/big-shoulders-stencil-text-800-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/hanken-grotesk-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/hanken-grotesk-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/bricolage-grotesque-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/bricolage-grotesque-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/barlow-400-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/barlow-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/barlow-600-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/barlow-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/barlow-700-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/barlow-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/barlow-condensed-500-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/barlow-condensed-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/barlow-condensed-700-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/barlow-condensed-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Nunito"; font-style: normal; font-weight: 500 900; font-display: swap; src: url("../fonts/nunito-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Nunito"; font-style: normal; font-weight: 500 900; font-display: swap; src: url("../fonts/nunito-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* Arquivo de pastas suspensas: verde de pasta, papel creme */
+:root[data-theme=pastas] {
+  --sans: "Archivo", "Segoe UI", sans-serif;
+  --petrol: #2d4a40; --petrol-2: #233b33; --petrol-ink: #b9cdbf; --petrol-soft: #e1e9e2;
+  --ground: #e4e8e3; --panel: #fbfaf6; --field: #fff; --hover: #f2f4ef;
+  --ink: #1d2421; --ink-2: #3a4540; --ink-3: #4f5a54;
+  --line: #dcdfd8; --line-2: #c6ccc5; --perf: #a9b2aa; --bubble-line: #d3d8d1;
+  --signal: #e8913a; --signal-soft: #fbefdc; --signal-hover: #f7e4c6;
+  --accent: #2d4a40; --accent-2: #1f3830; --sel: #cfe0d4; --author: #2d4a40;
+}
+:root[data-theme=pastas] .wordmark { font-stretch: 125%; }
+
+/* Carimbo de balcao: azul de carimbo, letra de estencil */
+:root[data-theme=carimbo] {
+  --sans: "Public Sans", "Segoe UI", sans-serif;
+  --display: "Big Shoulders Stencil Text", "Public Sans", sans-serif;
+  --petrol: #2a4fa0; --petrol-2: #213f82; --petrol-ink: #c9d4f0; --petrol-soft: #e7ecf7;
+  --ground: #f3f4f1; --panel: #fff; --hover: #f6f7fa;
+  --ink: #1b2030; --ink-2: #3a4050; --ink-3: #5a6070;
+  --line: #e1e3de; --line-2: #cfd2cc; --perf: #b0b4ad; --bubble-line: #d9dbd6;
+  --signal: #ff7a45; --signal-soft: #fff0e8; --signal-hover: #ffe3d4;
+  --accent: #2a4fa0; --accent-2: #213f82; --sel: #d3c8ea; --author: #5b3f8f;
+}
+:root[data-theme=carimbo] h1, :root[data-theme=carimbo] .wordmark { letter-spacing: .06em; }
+:root[data-theme=carimbo] h1 { font-size: 26px; }
+:root[data-theme=carimbo] .seg .v.big { font-size: 26px; letter-spacing: .02em; }
+
+/* Linha do pedido: azul-marinho de mapa de metro, ambar de linha */
+:root[data-theme=linha] {
+  --sans: "Hanken Grotesk", "Segoe UI", sans-serif;
+  --petrol: #14213d; --petrol-2: #0e1830; --petrol-ink: #a8b3cc; --petrol-soft: #e8ecf5;
+  --ground: #f4f1ea; --panel: #fffdf8; --hover: #f8f5ee;
+  --ink: #14213d; --ink-2: #3a4a70; --ink-3: #5b6478;
+  --line: #e1dbcd; --line-2: #d8d2c4; --perf: #bdb5a3; --bubble-line: #ddd6c8;
+  --signal: #e7a92b; --signal-soft: #fbf0d8; --signal-hover: #f7e6bf;
+  --accent: #14213d; --accent-2: #22335c; --sel: #d4ddf1; --author: #2f5fbf;
+}
+
+/* Mapa do passeio: verde de trilha, amarelo de placa */
+:root[data-theme=mapa] {
+  --sans: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --petrol: #1d3a28; --petrol-2: #152c1e; --petrol-ink: #b5cdb9; --petrol-soft: #e6f2df;
+  --ground: #eef3e6; --panel: #fffef8; --hover: #f5f8ef;
+  --ink: #1d3a28; --ink-2: #35503f; --ink-3: #4d6455;
+  --line: #dde6d2; --line-2: #cfdcc4; --perf: #a9bb9c; --bubble-line: #d6e1cc;
+  --signal: #ffd23f; --signal-soft: #fdf5d0; --signal-hover: #faedb5;
+  --accent: #2f7a3d; --accent-2: #24632f; --sel: #d6ebc9; --author: #2f7a3d;
+}
+:root[data-theme=mapa] .bubble { border-radius: 12px; }
+:root[data-theme=mapa] .msg.mine .msg-meta { color: #fff; }
+
+/* Painel da rodoviaria: grafite e ambar de letreiro */
+:root[data-theme=painel] {
+  --sans: "Barlow", "Segoe UI", sans-serif;
+  --display: "Barlow Condensed", "Barlow", sans-serif;
+  --petrol: #1b1d21; --petrol-2: #121316; --petrol-ink: #a7abb3; --petrol-soft: #ece8dd;
+  --ground: #f1efe9; --panel: #fffdf9; --hover: #f7f5f0;
+  --ink: #1b1d21; --ink-2: #3a3d44; --ink-3: #5c5f66;
+  --line: #ddd8cd; --line-2: #d6d2c8; --perf: #b8b2a5; --bubble-line: #ddd8cd;
+  --signal: #f5b82e; --signal-soft: #fdf1d4; --signal-hover: #fbe7b5;
+  --accent: #1b1d21; --accent-2: #33363d; --sel: #f8e2a6; --author: #1f6a63;
+}
+:root[data-theme=painel] h1, :root[data-theme=painel] .seg .v.big, :root[data-theme=painel] .chat-title strong { text-transform: uppercase; letter-spacing: .02em; font-weight: 700; }
+:root[data-theme=painel] h1 { font-size: 26px; }
+:root[data-theme=painel] .tabs button[aria-selected=true] { background: #f5b82e; color: #1b1d21; }
+:root[data-theme=painel] .wordmark { color: #f5b82e; }
+:root[data-theme=painel] .tabs button[aria-selected=true] .badge { background: #1b1d21; color: #f5b82e; }
+
+/* Elenco da equipe: lilas e pessego, cantos macios */
+:root[data-theme=elenco] {
+  --sans: "Nunito", "Segoe UI", sans-serif;
+  --petrol: #3a2e4f; --petrol-2: #2d2340; --petrol-ink: #d9cdf5; --petrol-soft: #efe8fb;
+  --ground: #fff8f1; --panel: #fff; --hover: #fdf6ef;
+  --ink: #3a2e4f; --ink-2: #4f4366; --ink-3: #6a5e7d;
+  --line: #f1e4d6; --line-2: #e6d6c4; --perf: #cdb9a4; --bubble-line: #eadccd;
+  --signal: #ff9e7a; --signal-soft: #ffeee6; --signal-hover: #ffe2d6;
+  --accent: #3a2e4f; --accent-2: #4f4366; --sel: #d9cdf5; --author: #6b4fb0;
+}
+:root[data-theme=elenco] .bubble { border-radius: 14px; }
+:root[data-theme=elenco] .btn, :root[data-theme=elenco] input:not([type=checkbox]), :root[data-theme=elenco] select, :root[data-theme=elenco] textarea { border-radius: 8px; }
+:root[data-theme=elenco] .avatar { border-radius: 50%; }
+:root[data-theme=elenco] .pedido-card, :root[data-theme=elenco] .auth-card { border-radius: 14px; }
+
+/* seletor de tema no menu */
+.menu-theme { display: grid; gap: 5px; padding: 8px 10px 10px; border-bottom: 1px dashed var(--perf); margin-bottom: 4px; }
+.menu-theme select { padding: 6px 8px; font-size: 14px; min-width: 240px; }
